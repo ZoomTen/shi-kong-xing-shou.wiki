@@ -15,3 +15,7 @@ Right, B, B, B, Left, A, A, A
 Left, Left, Right, Right, Up, Up, Down, Down
 
 (This code doesn't work due to bad programming)
+
+## Sound Test (GameShark)
+
+Enable the code `0119FAD0` and restart the Game Boy.
