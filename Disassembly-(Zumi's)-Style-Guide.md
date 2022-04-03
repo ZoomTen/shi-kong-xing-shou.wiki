@@ -1,5 +1,7 @@
 # Style guide
 
+This is based off pret's style guide.
+
 ## ASM
 
 * Labels are **not indented**
@@ -24,6 +26,8 @@
 * When in doubt, prefer lowercase
 
 ## Symbols
+
+This section is the criteria used by the repo's `ok` script.
 
 * WRAM symbols are PascalCase and begin with a lowercase 'w'.
 * HRAM symbols are PascalCase and begin with a lowercase 'h'.
