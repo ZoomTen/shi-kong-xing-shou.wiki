@@ -19,9 +19,9 @@ This is based off pret's style guide.
 * Some exceptions may be made for temporarily labelling data
 
 
-* SECTION, INCLUDE, MACRO, etc. directives should be uppercase
-* INCLUDEs can be indented for readability
-* Before every SECTION there should be two spaces
+* `SECTION`, `INCLUDE`, `MACRO`, etc. directives should be uppercase
+* `INCLUDE`s can be indented for readability
+* Before every `SECTION` there should be two spaces
 * Data macros should be lower_snake_case, except for RGB
 * When in doubt, prefer lowercase
 
@@ -44,7 +44,9 @@ Labels which describe the exact purpose of a symbol, e.g. `DisplayLogo` for a pi
 
 Map names should correspond with its constant name by directly converting UPPER_SNAKE_CASE to PascalCase and vice versa.
 
-Maps belonging to an area (such as indoor maps) should be formatted like so: `ForestP1`, `ForestP2` or `House1F`, `House2F`
+Maps belonging to an area (such as indoor maps) should be formatted like so:
+* `ForestP1`, `ForestP2` (forest part 1, forest part 2)
+* `House1F`, `House2F` (house 1st floor, house 2nd floor)
 
 For data, keywords that describe what part of the symbol goes **after** it (preceded with an underscore), e.g. `Logo_GFX`, `Logo_Palette`. See section 'Keywords' below.
 
