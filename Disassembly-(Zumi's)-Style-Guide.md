@@ -74,7 +74,7 @@ Undocumented WRAM symbols e.g. `wc000`, `wc001`, etc.
 
 Undocumented HRAM symbols e.g. `hFF80`, `hFF81`, etc.
 
-Use `utils/check_symbols.py` to help debug shifting issues.
+Use `utils/check_sym.py shi_kong_xing_shou.sym` to help debug shifting issues.
 
 ### Keywords
 
