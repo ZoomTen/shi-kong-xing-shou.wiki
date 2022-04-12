@@ -58,7 +58,7 @@ Non-English games: Constants/label names should be direct translations if possib
 
 How it is used is known but purpose still unknown, therefore still uses an address in the label.
 
-This takes the form of `Keyword_BB_AAAA` where BB = bank and AA = address, all 2-digit hexadecimal numbers.
+This takes the form of `Keyword_BB_AAAA` where BB = bank (2-digit or 3-digit) and AAAA = address (4-digit), all hexadecimal numbers
 
 For bank 0, the format of `Keyword_AAAA` should be used.
 
