@@ -78,21 +78,23 @@ Use `utils/check_sym.py shi_kong_xing_shou.sym` to help debug shifting issues.
 
 ### Keywords
 
+Overworld:
 * `Layout` - Game map layout consisting of blocks
 * `Blocks` - 32x32 map fragments consisting of metatiles
 * `Metatiles` - 16x16 map fragments consisting of graphics tiles
 * `Collision` - Game map collision data
 * `MapAttributes` - Visual attributes of a game map, defining all of the above
-* `Header` - Game map headers, determining warp points and event pointers
+* `MapHeader` - Game map headers, determining warp points and event pointers
 * `ObjectEvents` - Interactible events leading to scripts
 * `MapEvents` - Signposts and warps
+* `MovementData` - Map or sprite movement data
 
-
+Data:
 * `Script` - Game script
 * `Text` - Dialog text
 * `String` - Line of text to be printed immediately
 
-
+Display:
 * `GFX` - Graphics
 * `Pic` - Compressed graphics
 * `BGMap` - Direct background map
@@ -101,9 +103,7 @@ Use `utils/check_sym.py shi_kong_xing_shou.sym` to help debug shifting issues.
 * `Sprite` - Sprite definition data
 * `Palette` - Game Boy Color palettes
 
-
+Lists:
 * `Pointers` - For lists of data pointers/unknown pointers
 * `Jumptable` - Pointers to code fragments
 * `Sprites` - Sprite list
-
-* `MovementData` - Map or sprite movement data
